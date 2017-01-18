@@ -1,2 +1,16 @@
 * [npm](https://docs.npmjs.com/)
 * [npm guide](https://www.sitepoint.com/beginners-guide-node-package-manager/)
+
+
+## http-server
+* Used to run frontend locally on server environment
+* Install - **npm install http-server -g**
+* go to folder where you want run, and use command http-server
+
+## live-server
+* This is a little development server with live reload capability. Use it for hacking your HTML/JavaScript/CSS files, but not for deploying the final site.
+
+## lite-server
+
+## Browserify
+
