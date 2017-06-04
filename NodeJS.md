@@ -1,9 +1,52 @@
 # NodeJS
-* Javascript running on machine instead of browser
+* Javascript runtime built on Chrome v8 javascript engine
+* Javascript is a platform that allows you to run javascript on computer (instead of browser)
+* manipulate files, read, delete, update 
+* can communicate with databases
 * environment to run utilities like grunt, gulp etc
 * web server - expressjs, koa
-* there is no window or document object as it running as a separate process not inside any browser enviornment
+* there is no window or document object as it running as a separate process, not inside any browser environment
 
+## Why node js
+* it uses javascript
+* very fast (runs on Chrome v8 engine and uses non-blocking code)
+* huge ecosystem for open source module (npm)
+* great real-time services (chats)
+
+## V8 Engine
+* Takes javascript and converts something into that machine understands
+* Javascript -> **C++ -> Assembly Language ** (NodeJS/V8)-> Machine Code
+
+## The Global Object
+* not window or document -> we do not have browser anymore
+* it gives us some methods that comes with out of the box
+* Available in all module
+* exports
+* console
+* global
+* module
+* process
+* require
+* setImmediate()
+* setInterval()
+* setTimeout()
+* clearImmediate()
+* clearInterval()
+* clearTimeout()
+* __dirname
+* __filename
+
+
+## Installing
+### on windows
+* download MSI file
+* double click and install it
+
+### on mac
+* as simple as it is, just download and install
+
+## Basic Concept
+* 
 
 ## Super basic stuff using nodes
 ### How module works
