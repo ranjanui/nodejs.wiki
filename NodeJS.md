@@ -45,9 +45,6 @@
 ### on mac
 * as simple as it is, just download and install
 
-## Basic Concept
-* 
-
 ## Super basic stuff using nodes
 ### How module works
 * It is related to loading one file in to another
@@ -77,7 +74,6 @@ console.log(m2); //return object {b: 2}
 ### npm module
 * npm install module_name
 
-
 ### make a basic server
 * http server
 ```
@@ -90,3 +86,4 @@ var server = http.createServer(request, response) {
 
 server.listen(3000);
 ```
+
