@@ -98,6 +98,30 @@ myEmitter.on('someEvent', function(msg){
 
 myEmitter.emit('someEvent', 'This is custom event message');
 ```
+```
+var events = require('events');
+var utils = require('utils');
+
+var Person = function(name) {
+  this.name = name;
+}
+
+utils.inherits(Person, events.EventEmitter);
+
+var jhon = new Person('jhon');
+var mary = new Person('mary');
+var ryu = new Person('ryu');
+
+var people = [jhon, mary, ryu];
+people.forEach(function(person) {
+  person.on('speak', function(msg) {
+    console.log(this.name + " said: "+ msg);
+  })
+})
+jhon.emit('speak', 'i need water');
+mary.emit('speak', 'India won the match');
+ryu.emit('speak', 'Hello world');
+```
 
 ## Util Module
 
