@@ -87,3 +87,12 @@ var server = http.createServer(request, response) {
 server.listen(3000);
 ```
 
+## Event Module
+* Using EventEmitter constructor
+```
+var myEvent = new EventEmitter();
+
+```
+
+## Util Module
+
