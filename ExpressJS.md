@@ -47,7 +47,7 @@ app.get('/', function (req, res) {
    // --  
 })  
 ```
-#### Request properties
+#### Request Object Properties
 |Properties|Description|
 |---|---|
 |req.app|hold a reference to the instance of the express application that is using the middleware|
@@ -69,3 +69,64 @@ app.get('/', function (req, res) {
 |req.stale|It indicates whether the request is "stale," and is the opposite of req.fresh.|
 |req.subdomains|It represents an array of subdomains in the domain name of the request.|
 |req.xhr|A Boolean value that is true if the request's "x-requested-with" header field is "xmlhttprequest", indicating that the request was issued by a client library such as jQuery|
+
+#### Request Object Methods
+##### req.accepts(types)
+* Used to check whether the specified content types are acceptable, based on the request's Accept HTTP header field
+```
+req.accepts('html');  
+//=>?html?  
+req.accepts('text/html');  
+// => ?text/html?  
+```
+
+##### req.get(field)
+* This method returns the specified HTTP request header field.
+```
+req.get('Content-Type');  
+// => "text/plain"  
+req.get('content-type');  
+// => "text/plain"  
+req.get('Something');  
+// => undefined  
+```
+
+##### req.is(type)
+* This method returns true if the incoming request's "Content-Type" HTTP header field matches the MIME type specified by the type parameter
+```
+// With Content-Type: text/html; charset=utf-8  
+req.is('html');  
+req.is('text/html');  
+req.is('text/*');  
+// => true  
+```
+
+##### req.param(name[, default value])
+* This method is used to fetch the value of param name when present.
+```
+// ?name=sasha  
+req.param('name')  
+// => "sasha"  
+// POST name=sasha  
+req.param('name')  
+// => "sasha"  
+// /user/sasha for /user/:name   
+req.param('name')  
+// => "sasha"
+```
+
+### Response Object
+* specifies the HTTP response which is sent by an Express app when it gets an HTTP request
+* It sends response back to the client browser.
+* It facilitates you to put new cookies value and that will write to the client browser (under cross domain rule).
+* Once you res.send() or res.redirect() or res.render(), you cannot do it again, otherwise, there will be uncaught error.
+
+#### Response Object Properties
+|Property|Description|
+|---|---|
+|res.app|It holds a reference to the instance of the express application that is using the middleware.|
+|res.headerSent|It is a Boolean property that indicates if the app sent HTTP headers for the response.|
+|res.locals|It specifies an object that contains response local variables scoped to the request|
+
+#### Response Object Methods
+##### res.append(field [, value])
