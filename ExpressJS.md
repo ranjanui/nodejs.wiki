@@ -51,3 +51,21 @@ app.get('/', function (req, res) {
 |Properties|Description|
 |---|---|
 |req.app|hold a reference to the instance of the express application that is using the middleware|
+|req.baseurl|It specifies the URL path on which a router instance was mounted|
+|req.body|It contains key-value pairs of data submitted in the request body. By default, it is undefined, and is populated when you use body-parsing middleware such as body-parser.|
+|req.cookies|When we use cookie-parser middleware, this property is an object that contains cookies sent by the request|
+|req.fresh|It specifies that the request is "fresh." it is the opposite of req.stale.|
+|req.hostname|It contains the hostname from the "host" http header.|
+|req.ip|It specifies the remote IP address of the request.|
+|req.ips|When the trust proxy setting is true, this property contains an array of IP addresses specified in the ?x-forwarded-for? request header.|
+|req.originalurl|This property is much like req.url; however, it retains the original request URL, allowing you to rewrite req.url freely for internal routing purposes.|
+|req.params|An object containing properties mapped to the named route ?parameters?. For example, if you have the route /user/:name, then the "name" property is available as req.params.name. This object defaults to {}.|
+|req.path|It contains the path part of the request URL.|
+|req.protocol|The request protocol string, "http" or "https" when requested with TLS.|
+|req.query|An object containing a property for each query string parameter in the route.|
+|req.route|The currently-matched route, a string.|
+|req.secure|A Boolean that is true if a TLS connection is established.|
+|req.signedcoolies|When using cookie-parser middleware, this property contains signed cookies sent by the request, unsigned and ready for use.|
+|req.stale|It indicates whether the request is "stale," and is the opposite of req.fresh.|
+|req.subdomains|It represents an array of subdomains in the domain name of the request.|
+|req.xhr|A Boolean value that is true if the request's "x-requested-with" header field is "xmlhttprequest", indicating that the request was issued by a client library such as jQuery|
