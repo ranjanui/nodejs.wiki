@@ -130,3 +130,16 @@ req.param('name')
 
 #### Response Object Methods
 ##### res.append(field [, value])
+
+
+
+### Creating and using middleware
+```
+var app = express()
+var logging = function(req, res, next) {
+  console.log('Logging');
+}
+app.get('/', function(req, res) {
+  res.send('Hello world');
+})
+```
