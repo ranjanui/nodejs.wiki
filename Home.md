@@ -2,6 +2,7 @@
 * [npm](https://docs.npmjs.com/)
 * [npm guide](https://www.sitepoint.com/beginners-guide-node-package-manager/)
 * [nodejs tutorial](http://www.cybrhome.com/topic/nodejs-tutorials?utm_source=facebook&utm_campaign=AG-CM-FBGroupPost&utm_medium=social)
+* [https://github.com/azat-co/practicalnode](https://github.com/azat-co/practicalnode)
 
 
 ## http-server
