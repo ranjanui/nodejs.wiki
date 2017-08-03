@@ -1,4 +1,8 @@
 # NodeJS
+
+#### Link
+* [https://blog.risingstack.com/building-an-api-gateway-using-nodejs/](https://blog.risingstack.com/building-an-api-gateway-using-nodejs/)
+
 * Javascript runtime built on Chrome v8 javascript engine
 * Javascript is a platform that allows you to run javascript on computer (instead of browser)
 * manipulate files, read, delete, update 
